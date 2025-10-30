@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #0b0c10;
+    color: #fff;
+    width: 350px;
+    min-height: 420px;
+    overflow-y: auto;
+}
+
+.popup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.tagline {
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+.status-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.safe {
+    background: #00ff88;
+    animation: glow-safe 2s infinite alternate;
+}
+
+.moderate {
+    background: #ffd700;
+    animation: glow-moderate 2s infinite alternate;
+}
+
+.unsafe {
+    background: #ff3b30;
+    animation: glow-unsafe 2s infinite alternate;
+}
+
+/* ✨ Glowing animation */
+@keyframes glow-safe {
+    from {
+        box-shadow: 0 0 5px #00ff88;
+    }
+
+    to {
+        box-shadow: 0 0 15px #00ff88;
+    }
+}
+
+@keyframes glow-moderate {
+    from {
+        box-shadow: 0 0 5px #ffd700;
+    }
+
+    to {
+        box-shadow: 0 0 15px #ffd700;
+    }
+}
+
+@keyframes glow-unsafe {
+    from {
+        box-shadow: 0 0 5px #ff3b30;
+    }
+
+    to {
+        box-shadow: 0 0 15px #ff3b30;
+    }
+}
+
+h3 {
+    margin: 12px 0 5px 0;
+    font-size: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 4px;
+    width: 100%;
+    text-align: left;
+}
+
+p {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.4;
+    margin: 5px 0 12px 0;
+    text-align: left;
+}
+
+ul {
+    text-align: left;
+    font-size: 13px;
+    opacity: 0.9;
+    margin-top: 8px;
+    line-height: 1.5;
+    padding-left: 20px;
+}
